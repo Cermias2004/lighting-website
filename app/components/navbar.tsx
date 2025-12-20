@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 const Navbar = () => (
-    <nav className="bg-black backdrop-blur-md text-white px-6 py-2 opacity-80">
+    <nav className="absolute top-0 right-0 left-0 z-50 bg-black backdrop-blur-md text-white px-6 py-2 opacity-80">
         <div className="w-full mx-auto flex justify-between items-center">
             <div className="text-xl font-bold">
                 Logo
